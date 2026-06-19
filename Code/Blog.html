@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haider.mov</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.5.0/css/fontawesome.min.css">
+</head>
+<body>
+
+    <section class="sub-header">
+    <nav>
+    <a href="Index.html"><img src="Images/logo.png" ></a>
+     <div class="nav-links" id="navLinks">
+   <img src="Images/cross.png" alt="Close menu" class="menu-icon" onclick="hideMenu()">
+    <ul>
+        <li><a href="Index.html">HOME</a></li>
+        <li><a href="About.html">ABOUT</a></li>
+        <li><a href="Edit.html">EDITS</a></li>
+        <li><a href="Blog.html">BLOG</a></li>
+        <li><a href="Contact.html">CONTACT</a></li>
+    </ul>
+    </div>
+    <img src="Images/bar.png" alt="Open menu" class="menu-icon" onclick="showMenu()">
+    </nav>
+    <h1>What Our Clients says</h1>
+    </section>
+
+    <section class="blog-content">
+    <div class="row">
+        <div class="blog-left">
+            <img src="Images/review.jpg">
+            <h2>What our clients think about us</h2>
+            <br>
+            <h4>Chyadin Mursalin Shafin</h4>
+            <p>I have worked with Tanzir Haider on numerous VFX projects, from small edits to large-scale productions, and he has consistently exceeded my expectations.
+His attention to detail, creativity, and technical skills are truly impressive. No matter how complex the project is, he always understands the vision and delivers exactly what I have in mind.
+One of the things I appreciate most is his professionalism and reliability. He communicates well, meets deadlines, and ensures every project is polished to perfection.
+The quality of his work is outstanding, and he always goes the extra mile to achieve the best possible result. If you’re looking for a talented and dependable VFX editor, I highly recommend Tanzir Haider.
+It has been a pleasure working with him, and I look forward to collaborating on many more projects in the future.</p>
+
+<br>
+                <h4>Zubaer Imran</h4>
+                <p>He was very gentle and was very helpful with the revisions I asked for.
+                     He almost got things done at first try still I asked for some nessesary changes and He did that without any complain.
+                      Very professional style editing with after effect.</p>
+                      <br>
+                      <h4>Sazia Raihana</h4>
+                      <p>His edits seems smooth and clean to me.
+                         Pretty impressed by the quality matches my expectations as well,
+                         and he is an excellent Editor with a keen eye for detail.</p>
+            <div class="comment-box">
+                <h3>Leave a Review</h3>
+                <form class="comment-form">
+                    <input type="text" placeholder="Enter Name">
+                    <input type="email" placeholder="Enter Email">
+                    <textarea rows="5" placeholder="Your Review"></textarea>                       
+                    <button type="submit" class="hero-btn red-btn">Post Comment</button>
+                </form>
+            </div>
+            
+        </div>
+        <div class="blog-right">
+            <h3>Edits we've completed</h3>
+
+            <div>
+                <span>Short form content</span>
+                <span>20</span>
+            </div>
+         <div>
+            <span>Motion</span>
+            <span>25</span>
+         </div>
+         <div>
+            <span>Long form content</span>
+            <span>32</span>
+         </div>
+         <div>
+            <span>Anime Music Video</span>
+            <span>12</span>
+         </div>
+         <div>
+            <span>Experimental Content</span>
+            <span>01</span>
+         </div>
+
+        </div>
+    </div>
+</section>
+
+    
+
+
+   
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>We are a team of passionate video editors dedicated to providing top-quality editing services to our clients.
+             With years of experience and a commitment to excellence,<br> we strive to bring your vision to life through our editing expertise.</p>
+             <div class="icons">
+                 
+                <img src="Images/facebook.png" class="social"></img>
+                <img src="Images/instagram.png" class="social"></img>
+                <img src="Images/twitter.png" class="social"></img>
+                <img src="Images/linkedin.png" class="social"></img>
+                
+                
+
+             </div>
+
+
+
+        </section>
+
+
+
+
+
+
+ <script>
+    var navLinks = document.getElementById("navLinks");
+    function showMenu(){
+        navLinks.style.right = "0";
+    }
+    function hideMenu(){
+        navLinks.style.right = "-200px";
+    }
+ </script>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haider.mov</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.5.0/css/fontawesome.min.css">
+</head>
+<body>
+
+    <section class="sub-header">
+    <nav>
+    <a href="Index.html"><img src="Images/logo.png" ></a>
+     <div class="nav-links" id="navLinks">
+   <img src="Images/cross.png" alt="Close menu" class="menu-icon" onclick="hideMenu()">
+    <ul>
+        <li><a href="Index.html">HOME</a></li>
+        <li><a href="About.html">ABOUT</a></li>
+        <li><a href="Edit.html">EDITS</a></li>
+        <li><a href="Blog.html">BLOG</a></li>
+        <li><a href="Contact.html">CONTACT</a></li>
+    </ul>
+    </div>
+    <img src="Images/bar.png" alt="Open menu" class="menu-icon" onclick="showMenu()">
+    </nav>
+    <h1>About Us</h1>
+    </section>
+
+    <section>
+        <div class="about-content">
+            <div class="row">
+                <div class="about-col">
+                    <h1>We Are Haider.mov</h1>
+                    <p>We are a team of passionate video editors dedicated to providing top-quality editing services to our clients.
+                         With years of experience and a commitment to excellence,
+                          we strive to bring your vision to life through our editing expertise.</p>
+                    <a href="" class="hero-btn red-btn">Contact Us</a>
+                </div>
+                <div class="about-col">
+                    <img src="Images/about-us.jpg" alt="About Us Image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>We are a team of passionate video editors dedicated to providing top-quality editing services to our clients.
+             With years of experience and a commitment to excellence,<br> we strive to bring your vision to life through our editing expertise.</p>
+             <div class="icons">
+                 
+                <img src="Images/facebook.png" class="social"></img>
+                <img src="Images/instagram.png" class="social"></img>
+                <img src="Images/twitter.png" class="social"></img>
+                <img src="Images/linkedin.png" class="social"></img>
+                
+                
+
+             </div>
+
+
+
+        </section>
+
+
+
+
+
+
+ <script>
+    var navLinks = document.getElementById("navLinks");
+    function showMenu(){
+        navLinks.style.right = "0";
+    }
+    function hideMenu(){
+        navLinks.style.right = "-200px";
+    }
+ </script>
+
+
+
+
+</body>
+</html>
